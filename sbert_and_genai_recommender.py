@@ -32,7 +32,7 @@ OUTPUT_DIR = BASE_DIR / "SBERT VS GenAI"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 # SBERT
-SBERT_MODEL_NAME = "sentence-transformers/paraphrase-multilingual-mpnet-base-v2"  # deutschfähig
+SBERT_MODEL_NAME = "sentence-transformers/paraphrase-multilingual-mpnet-base-v2"  
 TOP_K = 5
 SHORTLIST_K = 30
 
